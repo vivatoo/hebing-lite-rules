@@ -1,0 +1,22 @@
+{
+  "generated": "2026-12-02 16:22:13 UTC+8",
+  "profile": "lite",
+  "sources": [
+    {
+      "name": "anti-AD",
+      "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt"
+    },
+    {
+      "name": "AWAvenue Ads Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
+    }
+  ],
+  "input_rules": 100310,
+  "duplicate_across_lists": 681,
+  "covered_by_parent_domain": 268,
+  "dead_under_exception": 3,
+  "wildcard_dropped": 1,
+  "output_rules": 100038,
+  "final_domains": 99928,
+  "output_file": "adblock-lite.txt"
+}

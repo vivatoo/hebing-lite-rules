@@ -1,13 +1,13 @@
 [Adblock Plus]
 ! Title: Merged Slim · anti-AD + AWAvenue (国内轻量版)
-! Description: 国内轻量版：anti-AD + AWAvenue Ads Rule，面向手机端与 iOS 内容拦截器容量。去掉 HaGeZi 的海外追踪长尾，保留国内与 App 内广告域名。
+! Description: 国内轻量版：anti-AD + AWAvenue Ads Rule。面向手机端与 AdGuard iOS 内容拦截器容量（单扩展上限 15 万条），本版约 10 万条，留出约 5 万条余量。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-02 10:24:30 UTC+8
+! Generated: 2026-12-02 16:22:13 UTC+8
 ! Rules: 100038
 ! Sources:
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 682 条 · 父域覆盖 268 条 · 例外死规则 3 条 · 通配冗余 1 条
+! Removed: 跨源重复 681 条 · 父域覆盖 268 条 · 例外死规则 3 条 · 通配冗余 1 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
