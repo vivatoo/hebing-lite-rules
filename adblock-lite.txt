@@ -2,7 +2,7 @@
 ! Title: Merged Slim · anti-AD + AWAvenue (国内轻量版)
 ! Description: 国内轻量版：anti-AD + AWAvenue Ads Rule。面向手机端与 AdGuard iOS 内容拦截器容量（单扩展上限 15 万条），本版约 10 万条，留出约 5 万条余量。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-03 16:00:00 UTC+8
+! Generated: 2026-12-04 16:06:17 UTC+8
 ! Rules: 100060
 ! Sources:
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
