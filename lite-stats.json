@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 06:03:50 UTC+8",
+  "generated": "2026-12-14 22:41:25 UTC+8",
   "profile": "lite",
   "sources": [
     {
@@ -11,12 +11,12 @@
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt"
     }
   ],
-  "input_rules": 103299,
+  "input_rules": 101691,
   "duplicate_across_lists": 681,
   "covered_by_parent_domain": 268,
   "dead_under_exception": 3,
   "wildcard_dropped": 1,
-  "output_rules": 103027,
-  "final_domains": 102917,
+  "output_rules": 101419,
+  "final_domains": 101309,
   "output_file": "adblock-lite.txt"
 }
