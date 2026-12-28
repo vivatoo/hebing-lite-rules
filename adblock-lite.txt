@@ -2,12 +2,12 @@
 ! Title: Merged Slim · anti-AD + AWAvenue (国内轻量版)
 ! Description: 国内轻量版：anti-AD + AWAvenue Ads Rule。面向手机端与 AdGuard iOS 内容拦截器容量（单扩展上限 15 万条），本版约 10 万条，留出约 5 万条余量。
 ! Syntax: AdBlock / AdGuard
-! Generated: 2026-12-28 15:10:37 UTC+8
-! Rules: 104933
+! Generated: 2026-12-29 06:50:43 UTC+8
+! Rules: 104943
 ! Sources:
 !   - anti-AD: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 !   - AWAvenue Ads Rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! Removed: 跨源重复 681 条 · 父域覆盖 276 条 · 例外死规则 3 条 · 通配冗余 1 条
+! Removed: 跨源重复 680 条 · 父域覆盖 285 条 · 例外死规则 3 条 · 通配冗余 1 条
 !------------------------------------------------------------
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -9151,6 +9151,7 @@
 ||analytics.makro.be^
 ||analytics.makro.pt^
 ||analytics.mambaui.com^
+||analytics.map.qq.com^
 ||analytics.martinandosa.com^
 ||analytics.maskyoo.net^
 ||analytics.massivwerthaus.at^
@@ -9383,6 +9384,7 @@
 ||analytics.unilogcorp.com^
 ||analytics.unive.nl^
 ||analytics.upress.io^
+||analytics.us.tiktok.com^
 ||analytics.uwindsor.ca^
 ||analytics.uxmetrics.com^
 ||analytics.valheimgamer.com^
@@ -13433,6 +13435,7 @@
 ||bdl.xefyr.com^
 ||bdlm.120askimages.com^
 ||bdlmggcs1.familydoctor.com.cn^
+||bdlog.tanx.com^
 ||bdm.911cha.com^
 ||bdm.ye-su.cn^
 ||bdmjs.xywy.com^
@@ -15114,6 +15117,7 @@
 ||boothmythevergreen.com^
 ||bootingunpickedusable.com^
 ||bootpreload.uve.weibo.com^
+||bootrealtime.uve.weibo.com^
 ||bootstraplugin.com^
 ||bootyregisteredcleared.com^
 ||boowang.com^
@@ -31776,6 +31780,7 @@
 ||ewygto.swanicoco.co.kr^
 ||ewykdrcicvpob.online^
 ||ewyncbrhvnpnq.site^
+||ex.m.jd.com^
 ||ex.mobmore.com^
 ||ex.tanx.com^
 ||exacdn.com^
@@ -68242,6 +68247,8 @@
 ||preformbiunial.com^
 ||pregrados.javeriana.edu.co^
 ||prehendkafirs.com^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||premierbuyer.edm.globalsources.com^
 ||premiumads.net^
 ||premiumapp.byjus.com^
@@ -75758,6 +75765,7 @@
 ||sdkauth.hpplay.cn^
 ||sdkclick.com^
 ||sdkclick.mobile.sina.cn^
+||sdkclick.uve.weibo.com^
 ||sdkconf.avlyun.com^
 ||sdkconfig.play.aiseet.atianqi.com^
 ||sdkconfig.video.qq.com^
@@ -76838,6 +76846,7 @@
 ||sgxyzlbwstupj.website^
 ||sh.b.inhaabit.com^
 ||sh.hsfzexsg.com^
+||sh.jd.com^
 ||sh996.dftoutiao.com^
 ||sha50.com^
 ||shabby-original.pro^
@@ -85208,6 +85217,7 @@
 ||suffocatedeliberatelyslid.com^
 ||suffolkleifite.com^
 ||sufjiswidpcpa.site^
+||sugar.zhihu.com^
 ||sugarchurch.com^
 ||sugaryphoto.pro^
 ||suggesthometown.com^
